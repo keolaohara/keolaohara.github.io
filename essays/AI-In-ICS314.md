@@ -43,12 +43,12 @@ I used ChatGPT for outlines, grammar, and sentence structure. In my coding stand
 
 For Fuel for Thought, ChatGPT helped me explore what it would take to collect restaurant information automatically. I started thinking about what our app would need after launch, like keeping prices up to date and finding a source that actually includes nutrition information. That made it easier to distinguish what we could build for the milestone from what a live service would need. I still would have had to check what data a provider offered and whether we could use it before building around it.
 
-<img src="/img/larp2.jpg"
+<img src="/img/larp2.png"
      alt="Smart Stack Overflow Question"
      width="300"
      style="float: left; margin-right: 20px; margin-bottom: 10px;">
 
-<img src="/img/larp.jpg"
+<img src="/img/larp.png"
      alt="Smart Stack Overflow Question"
      width="300"
      style="float: left; margin-right: 20px; margin-bottom: 10px;">
