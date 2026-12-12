@@ -43,6 +43,16 @@ I used ChatGPT for outlines, grammar, and sentence structure. In my coding stand
 
 For Fuel for Thought, ChatGPT helped me explore what it would take to collect restaurant information automatically. I started thinking about what our app would need after launch, like keeping prices up to date and finding a source that actually includes nutrition information. That made it easier to distinguish what we could build for the milestone from what a live service would need. I still would have had to check what data a provider offered and whether we could use it before building around it.
 
+<img src="/img/larp2.jpg"
+     alt="Smart Stack Overflow Question"
+     width="300"
+     style="float: left; margin-right: 20px; margin-bottom: 10px;">
+
+<img src="/img/larp.jpg"
+     alt="Smart Stack Overflow Question"
+     width="300"
+     style="float: left; margin-right: 20px; margin-bottom: 10px;">
+
 ### 6. Learning a Concept / Tutorial
 “Explain how filter() works in plain language using a short TypeScript example. Show what gets returned after the condition is checked.”
 
@@ -64,7 +74,7 @@ The example was useful because I could check it by hand before putting the condi
 ### 10. Explaining Code
 “Walk me through what happens when Project Euler One reaches 15. Would checking divisibility by 3 and 5 separately add it twice?”
 
-For Project Euler One, ChatGPT helped me work through what happens when a number is divisible by both 3 and 5. Tracing the number 15 made it clear why two separate checks that each add to the total would count it twice. With one condition using ||, the number gets added once. That short explanation was enough because I could verify it by hand. A walkthrough of the whole program would have buried the one detail I was trying to understand.
+For Project Euler One, ChatGPT helped me work through what happens when a number is divisible by both 3 and 5. Tracing the number 15 made it clear why two separate checks that each add to the total would count it twice. That short explanation was enough because I could verify it by hand. A walkthrough of the whole program would have buried the one detail I was trying to understand.
 
 ### 11. Writing Code
 “Help me write the function that scores a Blackjack hand. How should the function handle an ace when counting it as 11 takes the hand over 21?”
