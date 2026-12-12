@@ -53,6 +53,8 @@ For Fuel for Thought, ChatGPT helped me explore what it would take to collect re
      width="300"
      style="float: left; margin-right: 20px; margin-bottom: 10px;">
 
+<div style="clear: both;"></div>
+
 ### 6. Learning a Concept / Tutorial
 “Explain how filter() works in plain language using a short TypeScript example. Show what gets returned after the condition is checked.”
 
