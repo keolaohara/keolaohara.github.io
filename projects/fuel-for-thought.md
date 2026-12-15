@@ -9,7 +9,7 @@ labels:
   - ICS 314
   - JavaScript
   - PostgreSQL
-summary: "My team built a meal finder for UH Mānoa students. I worked on the prototype, student profiles, and Community reviews."
+summary: "My team built a meal finder for UH Mānoa students. I focused on developing the prototype, student profiles, and Community reviews."
 ---
 
 ## Finding lunch between classes
