@@ -9,7 +9,7 @@ labels:
   - ICS 314
   - JavaScript
   - PostgreSQL
-summary: "Created a functional, interactive website for UH Manoa students, within ICS 314's parameters.
+summary: "Created a functional, interactive website for UH Manoa students, within ICS 314's parameters."
 ---
 
 ## Finding lunch between classes
