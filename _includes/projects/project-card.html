@@ -1,7 +1,7 @@
 <div class="card mb-3">
   <div class="row g-0">
     <div class="col-sm-6 col-md-4">
-      <img src="{{ site.baseurl }}/{{ include.page.image }}" height="225px" class="rounded-start"{% if include.page.image == "img/LP.png" %} style="width: 100%; object-fit: contain;" alt="Fuel for Thought meal search"{% endif %}>
+      <img src="{{ site.baseurl }}/{{ include.page.image }}" height="225px" class="rounded-start" style="width: 100%; object-fit: contain;" alt="{{ include.page.title | escape }}">
     </div>
     <div class="col-sm-6 col-md-8">
       <div class="card-body">

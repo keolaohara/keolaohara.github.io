@@ -2,21 +2,21 @@
 layout: project
 type: project
 image: img/micromouse/25thICON.png
-title: "Software App Develoment"
+title: "Tropic Lightning Week Competition Tracker"
 date: 2026
 published: true
 labels:
-  - VS
-  - Github
+  - React Native
+  - Expo
+  - GitHub
   - JavaScript
-  - Json
   - JSX
-summary: "Worked alongside three other computer science students to create, design, and publish a competition tracking app for the U.S. Army."
+summary: "Three other computer science students and I built a U.S. Army app for checking competition schedules, scores, and unit rankings."
 ---
 
 <div class="text-center p-4">
-  <img width="200px" src="../img/micromouse/app1.png" class="img-thumbnail" >
-  <img width="200px" src="../img/micromouse/app2.png" class="img-thumbnail" >
+  <img width="200" src="../img/micromouse/app1.png" alt="Tropic Lightning Week app screenshot 1" class="img-thumbnail" >
+  <img width="200" src="../img/micromouse/app2.png" alt="Tropic Lightning Week app screenshot 2" class="img-thumbnail" >
 </div>
 
 During my summer internship, I worked as a developer on a mobile application for the 25th Infantry Division's Tropic Lightning Week. The purpose of the app was to provide one place for soldiers and event organizers to view competition schedules, track scores, and see unit rankings throughout the event. The application also included administrative features that allowed authorized users to manage competitions, update scores, and organize event information.

@@ -5,7 +5,7 @@
     "picture": "https://github.com/keolaohara.png",
     "email": "aohara6@hawaii.edu",
     "website": "https://keolaohara.github.io",
-    "summary": "I am fourth-year year student pursuing a B.S. degree in Computer Science, graduating in Fall 2027.",
+    "summary": "I’m a fourth-year computer science student at the University of Hawaiʻi at Mānoa. I expect to graduate in fall 2027 with a B.S. in Computer Science. I’m interested in network security and enjoy building apps that help people make everyday decisions.",
     "location": {
       "address": "",
       "postalCode": "96822",
@@ -40,16 +40,16 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": ["C", "C++", "Java"]
+      "keywords": ["C", "C++", "Java", "JavaScript", "TypeScript", "React Native"]
     },
     {
-      "name": "Toolsets/OS",
-      "keywords": ["MacOS", "Ubuntu", "Git/GitHub", "g++", "TI LaunchPad"]
+      "name": "Tools and Operating Systems",
+      "keywords": ["macOS", "Expo", "ESLint", "Ubuntu", "Git/GitHub", "g++", "TI LaunchPad"]
     }
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
+      "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
       "area": "Computer Science (expected Fall 2027)",
       "studyType": "B.S.",
       "startDate": "2024-08-24",
@@ -64,9 +64,9 @@
       "website": "",
       "startDate": "2026-06-15",
       "endDate": "2026-08-07",
-      "summary": "Assisted the U.S. Army in developing and publishing a mobile application.",
+      "summary": "Helped build and publish a React Native competition tracker for Tropic Lightning Week.",
       "highlights": [
-        "Designed, updated, and built a functional application to track soldier's schedules."
+        "Developed competition search, schedule navigation, and score entry for the mobile app."
       ]
     },
     {
@@ -75,9 +75,9 @@
       "website": "https://eliteparking.net/",
       "startDate": "2026-03-27",
       "endDate": "Present",
-      "summary": "Welcome and assist guests with parking their vehicles",
+      "summary": "Welcome and assist guests with parking their vehicles.",
       "highlights": [
-        "Provide excellent customer service",
+        "Provide customer service in a busy parking facility.",
         "Communicate and work effectively in fast-paced environments."
       ]
     }
@@ -87,11 +87,11 @@
       "organization": "Grace Honolulu Church",
       "website": "https://gracehonolulu.org/",
       "position": "Grace Kidz Ministry Helper",
-      "startDate": "2025-02-1",
+      "startDate": "2025-02-01",
       "endDate": "2026-08-31",
-      "summary": "Supervised and facilitated activities for children ages 5-10",
+      "summary": "Supervised and facilitated activities for children ages 5–10.",
       "highlights": [
-        "Maintained a welcoming and friendly environment while teaching and supervising children"
+        "Maintained a welcoming and friendly environment while teaching and supervising children."
       ]
     },
     {
@@ -100,9 +100,9 @@
       "position": "Volunteer",
       "startDate": "2021-06-17",
       "endDate": "2021-06-17",
-      "summary": "Helped facilitate games during Special Olympics events",
+      "summary": "Helped facilitate games during Special Olympics events.",
       "highlights": [
-        "Communicated and supported individuals with special needs"
+        "Communicated with athletes and supported them during activities."
       ]
     }
   ],

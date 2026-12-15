@@ -9,12 +9,12 @@ labels:
   - ICS 314
   - JavaScript
   - PostgreSQL
-summary: "Created a functional, interactive website for UH Manoa students, within ICS 314's parameters."
+summary: "My team built a meal finder for UH Mānoa students. I developed the prototype, student profiles, and Community features."
 ---
 
 ## Finding lunch between classes
 
-If I have $10 and 25 minutes before my next class, where can I grab lunch and still make it back on time? This is a common problem that many college students face, especially at UH Manoa. With limited budgets, busy schedules, and different dietary preferences, finding somewhere to eat can become surprisingly difficult.
+If I have $10 and 25 minutes before my next class, where can I grab lunch and still make it back on time? This is a common problem that many college students face, especially at UH Mānoa. With limited budgets, busy schedules, and different dietary preferences, finding somewhere to eat can become surprisingly difficult.
 
 For our ICS 314 final project, our group developed Fuel for Thought, a web application designed to help students find affordable and accessible meals around campus. Students can search for meals based on price, nutritional information, walking distance, and dietary preferences. They can also explore nearby restaurants through an interactive map, compare menu items, and generate meal recommendations based on their personal goals.
 
@@ -44,7 +44,7 @@ Throughout development, I also worked with my teammates through GitHub, where we
 
 ## What I learned
 
-Before taking ICS 314, most of my programming experience involved smaller assignments where I was responsible for writing and understanding my own code. Working on Fuel for Thought gave me a better understanding of what it takes to develop a larger software application alongside other developers.
+Before taking ICS 314, I mostly worked on smaller programming assignments where I wrote and maintained my own code. Working on Fuel for Thought gave me a better understanding of what it takes to develop a larger software application alongside other developers.
 
 One of the biggest lessons I learned was the importance of communication and organization. Since multiple people were working on different features simultaneously, changes made by one person could affect another person's work. Using GitHub issues, branches, and pull requests helped us keep track of our progress and manage those changes.
 
